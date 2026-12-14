@@ -5,7 +5,7 @@ server_socket = socket.socket(
     socket.SOCK_DGRAM
 )
 # Bind server to IP address and port number
-server_socket.bind(("127.0.0.1", 5000))
+server_socket.bind(("127.0.0.1", 5307))
 print("UDP Server is ready...")
 while True:
     # Receive message from client
