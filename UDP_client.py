@@ -9,7 +9,7 @@ message = input("Enter message: ")
 # Send message to server
 client_socket.sendto(
     message.encode(),
-    ("127.0.0.1", 5000)
+    ("127.0.0.1", 5307)
 )
 # Receive response from server
 response, server_address = client_socket.recvfrom(1024)
